@@ -1,0 +1,10 @@
+0: PtSimpleField(field=(id:118)benchmark.objects.A#f)
+1: PtSimpleField(field=(id:118)benchmark.objects.H#a)
+2: PtSimpleField(field=(id:118)benchmark.objects.Q#a)
+3: PtSimpleField(field=(id:118)benchmark.objects.G#a)
+4: PtArrayElementField
+5: PtSimpleField(field=(id:118)benchmark.objects.A#i)
+6: PtSimpleField(field=(id:118)benchmark.objects.A#g)
+7: PtSimpleField(field=(id:118)benchmark.objects.A#h)
+8: PtSimpleField(field=(id:118)benchmark.objects.N#value)
+9: PtSimpleField(field=(id:118)benchmark.objects.N#next)

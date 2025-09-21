@@ -1,0 +1,23 @@
+0: void
+1: benchmark.objects.A
+2: java.lang.Object
+3: java.util.LinkedList<E>
+4: benchmark.objects.B
+5: java.util.HashSet<E>
+6: benchmark.objects.A[]
+7: collections.List2
+8: java.util.HashMap<K, V>
+9: java.util.ArrayList<E>
+10: benchmark.objects.N
+11: benchmark.objects.H
+12: boolean
+13: benchmark.objects.Q
+14: collections.List1
+15: benchmark.objects.G
+16: int
+17: java.util.Iterator<E>
+18: benchmark.objects.P
+19: collections.Array1
+20: collections.Map1
+21: collections.Set1
+22: java.lang.String
